@@ -1248,7 +1248,7 @@ body {
 
     <div class="section-header">
       <div class="section-title">Quick Launch</div>
-      <div class="section-sub">Free automations</div>
+      <div class="section-sub">All automations</div>
     </div>
   <div class="quick-grid" id="quick-grid" style="margin-bottom:28px;"></div>  
        <div class="mini-assistant">
@@ -1412,7 +1412,7 @@ const automations = [
   },
   {
     id:'renamer', type:'renamer', icon:'✏', name:'Bulk Renamer', badge:'File Ops',
-    category:'File Management', tier:'pro', duration:2000,
+    category:'File Management', tier:'free', duration:2000,
     gradient:'linear-gradient(135deg,#92400e,#b45309)',
     accent:'#b45309', glow:'#f59e0b',
     info:['Sequential naming','Custom base name','Sort first'],
@@ -1422,7 +1422,7 @@ const automations = [
   },
   {
     id:'backup', type:'backup', icon:'🛡', name:'Auto Backup', badge:'Backup',
-    category:'File Management', tier:'pro', duration:3000,
+    category:'File Management', tier:'free', duration:3000,
     gradient:'linear-gradient(135deg,#1e3a5f,#1d4ed8)',
     accent:'#2563eb', glow:'#3b82f6',
     info:['Local · Drive · Dropbox','Scheduled daily','Dated folders'],
@@ -1432,7 +1432,7 @@ const automations = [
   },
   {
     id:'duplicate', type:'duplicate', icon:'🔍', name:'Duplicate Detector', badge:'Scanner',
-    category:'File Management', tier:'pro', duration:6500,
+    category:'File Management', tier:'free', duration:6500,
     gradient:'linear-gradient(135deg,#7f1d1d,#b91c1c)',
     accent:'#dc2626', glow:'#ef4444',
     info:['MD5 checksums','Report or delete','Deep scan'],
@@ -1452,7 +1452,7 @@ const automations = [
   },
   {
     id:'email', type:'email', icon:'✉', name:'Daily Digest', badge:'Email',
-    category:'System', tier:'pro', duration:2600,
+    category:'System', tier:'free', duration:2600,
     gradient:'linear-gradient(135deg,#2e1065,#6d28d9)',
     accent:'#7c3aed', glow:'#8b5cf6',
     info:['CPU · RAM · Uptime','Desktop notification','Morning summary'],
@@ -1462,7 +1462,7 @@ const automations = [
   },
   {
     id:'script', type:'script', icon:'⟩_', name:'Deploy Script', badge:'Script',
-    category:'System', tier:'pro', duration:4000,
+    category:'System', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#1c1917,#44403c)',
     accent:'#5b5149', glow:'#a8a29e',
     info:['Python · Bash · Node','Real terminal','Auto-detects interpreter'],
@@ -1472,7 +1472,7 @@ const automations = [
   },
   {
     id:'startup', type:'startup', icon:'🚀', name:'Startup Manager', badge:'System',
-    category:'System', tier:'pro', duration:4000,
+    category:'System', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#0c4a6e,#0369a1)',
     accent:'#0369a1', glow:'#0ea5e9',
     info:['View all entries','Opens system settings','All platforms'],
@@ -1502,7 +1502,7 @@ const automations = [
   },
   {
     id:'web', type:'web', icon:'🌐', name:'Launch Workspace', badge:'Web',
-    category:'Network & Web', tier:'pro', duration:1800,
+    category:'Network & Web', tier:'free', duration:1800,
     gradient:'linear-gradient(135deg,#042f2e,#0f766e)',
     accent:'#0f766e', glow:'#14b8a6',
     info:['Saved URL sets','One-click launch','Multiple workspaces'],
@@ -1512,7 +1512,7 @@ const automations = [
   },
   {
     id:'assessment', type:'assessment', icon:'📊', name:'Company Assessment', badge:'Diagnostic',
-    category:'Business', tier:'pro', duration:8000,
+    category:'Business', tier:'free', duration:8000,
     gradient:'linear-gradient(135deg,#451a03,#92400e)',
     accent:'#b45309', glow:'#f59e0b',
     info:['CPU · RAM · Disk · Network','Security scan','Score + report'],
@@ -1542,7 +1542,7 @@ const automations = [
   },
   {
     id:'scraper', type:'scraper', icon:'🕷', name:'Web Scraper', badge:'Scrape',
-    category:'Network & Web', tier:'pro', duration:5000,
+    category:'Network & Web', tier:'free', duration:5000,
     gradient:'linear-gradient(135deg,#1a0533,#6d28d9)',
     accent:'#7e22ce', glow:'#a855f7',
     info:['CSS selector','Multi-page','CSV · JSON · Excel'],
@@ -1552,7 +1552,7 @@ const automations = [
   },
   {
     id:'pdf2img', type:'pdf2img', icon:'🖼', name:'PDF to Image', badge:'Convert',
-    category:'File Management', tier:'pro', duration:4000,
+    category:'File Management', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['PNG · JPEG','Custom resolution','Batch pages'],
@@ -1562,7 +1562,7 @@ const automations = [
   },
   {
     id:'img2pdf', type:'img2pdf', icon:'📑', name:'Image to PDF', badge:'Convert',
-    category:'File Management', tier:'pro', duration:4000,
+    category:'File Management', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['JPG · PNG','Multi-image','Custom page size'],
@@ -1572,7 +1572,7 @@ const automations = [
   },
   {
     id:'compressor', type:'compressor', icon:'🗜', name:'File Compressor', badge:'Zip',
-    category:'File Management', tier:'pro', duration:4000,
+    category:'File Management', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['Files or folder','Adjustable ratio','.zip output'],
@@ -1602,7 +1602,7 @@ const automations = [
   },
   {
     id:'invoice', type:'invoice', icon:'🧾', name:'Invoice Generator', badge:'Generate',
-    category:'Business', tier:'pro', duration:3000,
+    category:'Business', tier:'free', duration:3000,
     gradient:'linear-gradient(135deg,#0f172a,#312e81)',
     accent:'#4338ca', glow:'#818cf8',
     info:['Line items','Auto tax + total','PDF output'],
@@ -1612,7 +1612,7 @@ const automations = [
   },
   {
     id:'filesplitter', type:'filesplitter', icon:'✂', name:'File Splitter', badge:'Split',
-    category:'File Management', tier:'pro', duration:3000,
+    category:'File Management', tier:'free', duration:3000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['Split by size','Rejoin chunks','Any file type'],
@@ -1622,7 +1622,7 @@ const automations = [
   },
   {
     id:'expensetracker', type:'expensetracker', icon:'💰', name:'Expense Tracker', badge:'Export',
-    category:'Business', tier:'pro', duration:2000,
+    category:'Business', tier:'free', duration:2000,
     gradient:'linear-gradient(135deg,#0f172a,#312e81)',
     accent:'#4338ca', glow:'#818cf8',
     info:['Persists between sessions','Categorized','Excel export'],
@@ -1632,7 +1632,7 @@ const automations = [
   },
   {
     id:'clipboardhistory', type:'clipboardhistory', icon:'📋', name:'Clipboard History', badge:'Track',
-    category:'System', tier:'pro', duration:1500,
+    category:'System', tier:'free', duration:1500,
     gradient:'linear-gradient(135deg,#312e81,#1e1b4b)',
     accent:'#6d28d9', glow:'#8b5cf6',
     info:['Auto-tracks copies','Pin favorites','Click to re-copy'],
@@ -1642,7 +1642,7 @@ const automations = [
   },
   {
     id:'appuninstaller', type:'appuninstaller', icon:'🗑', name:'App Uninstaller Helper', badge:'Manage',
-    category:'System', tier:'pro', duration:2000,
+    category:'System', tier:'free', duration:2000,
     gradient:'linear-gradient(135deg,#312e81,#1e1b4b)',
     accent:'#6d28d9', glow:'#8b5cf6',
     info:['Lists installed apps','Shows sizes','One-click uninstall'],
@@ -1652,7 +1652,7 @@ const automations = [
   },
   {
     id:'mediaconverter', type:'mediaconverter', icon:'🎬', name:'Video/Audio Converter', badge:'Convert',
-    category:'File Management', tier:'pro', duration:5000,
+    category:'File Management', tier:'free', duration:5000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['MP4 · WEBM · MP3 · WAV','Extract audio','Batch-friendly'],
@@ -1662,7 +1662,7 @@ const automations = [
   },
   {
     id:'videocompressor', type:'videocompressor', icon:'📉', name:'Video Compressor', badge:'Shrink',
-    category:'File Management', tier:'pro', duration:5000,
+    category:'File Management', tier:'free', duration:5000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['Adjustable quality','Keeps format','Great for email/upload limits'],
@@ -1672,7 +1672,7 @@ const automations = [
   },
   {
     id:'pdfmerge', type:'pdfmerge', icon:'🔗', name:'Merge PDFs', badge:'Combine',
-    category:'File Management', tier:'pro', duration:2500,
+    category:'File Management', tier:'free', duration:2500,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['Combine multiple PDFs','Keeps page order','One click'],
@@ -1682,7 +1682,7 @@ const automations = [
   },
   {
     id:'pdfprotect', type:'pdfprotect', icon:'🔒', name:'PDF Watermark & Protect', badge:'Secure',
-    category:'File Management', tier:'pro', duration:3000,
+    category:'File Management', tier:'free', duration:3000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['Add watermark text','Password protect','Both or either'],
@@ -1692,7 +1692,7 @@ const automations = [
   },
   {
     id:'imagetotext', type:'imagetotext', icon:'📝', name:'Image to Text', badge:'OCR',
-    category:'File Management', tier:'pro', duration:4000,
+    category:'File Management', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#1e1b4b,#4338ca)',
     accent:'#2563eb', glow:'#60a5fa',
     info:['Photos of handouts','Works offline','Copy or save .txt'],
@@ -1702,7 +1702,7 @@ const automations = [
   },
   {
     id:'largefiles', type:'largefiles', icon:'📦', name:'Large File Finder', badge:'Scan',
-    category:'System', tier:'pro', duration:4000,
+    category:'System', tier:'free', duration:4000,
     gradient:'linear-gradient(135deg,#431407,#c2410c)',
     accent:'#c2410c', glow:'#f97316',
     info:['Choose location','Adjustable size','Delete or open'],
@@ -1925,7 +1925,7 @@ function buildQuickCard(auto, delay = 0) {
 function renderDashboard() {
   const grid = document.getElementById('quick-grid');
   grid.innerHTML = '';
-  automations.filter(a => a.tier === 'free').forEach((a, i) => grid.appendChild(buildQuickCard(a, i*0.05)));
+  automations.forEach((a, i) => grid.appendChild(buildQuickCard(a, i*0.05)));
   updateAutomationStats();
 }
 
@@ -1974,15 +1974,15 @@ const helpFAQ = [
   { keys: ['organize','organizer','sort files','file organizer'],
     a: `File Organizer sorts files in a folder you choose into labeled subfolders by type (Images, Documents, Videos, etc). It always asks for confirmation before moving anything, and you can undo the last run from Settings → "Undo last File Organize."` },
   { keys: ['rename','renamer','bulk rename'],
-    a: `Bulk Renamer (Pro) renames every file in a folder sequentially using a base name you choose — e.g. "Vacation 1", "Vacation 2"... Pick the folder, set a starting number, and go.` },
+    a: `Bulk Renamer renames every file in a folder sequentially using a base name you choose — e.g. "Vacation 1", "Vacation 2"... Pick the folder, set a starting number, and go.` },
   { keys: ['backup','google drive','dropbox','onedrive'],
-    a: `Auto Backup (Pro) can save to a local folder, an external drive, Google Drive, or Dropbox. Cloud destinations need a one-time "Connect" step in the backup dialog before your first backup.` },
+    a: `Auto Backup can save to a local folder, an external drive, Google Drive, or Dropbox. Cloud destinations need a one-time "Connect" step in the backup dialog before your first backup.` },
   { keys: ['scrape','scraper','css selector','scraping'],
-    a: `Web Scraper (Pro) pulls data from any page using a CSS selector you provide — right-click any element in your browser → Inspect to find one. Use "Preview" first to check your selector works before exporting.` },
+    a: `Web Scraper pulls data from any page using a CSS selector you provide — right-click any element in your browser → Inspect to find one. Use "Preview" first to check your selector works before exporting.` },
   { keys: ['pdf protect','password protect','watermark','pdf password'],
-    a: `PDF Watermark & Protect (Pro) can add a watermark, a password, or both. If you see a file ending in "-NOT-password-protected.pdf", the password step failed — that file is NOT secured, even though the watermark worked. Try again, and contact support if it keeps failing.` },
+    a: `PDF Watermark & Protect can add a watermark, a password, or both. If you see a file ending in "-NOT-password-protected.pdf", the password step failed — that file is NOT secured, even though the watermark worked. Try again, and contact support if it keeps failing.` },
   { keys: ['ocr','image to text','extract text','scan text'],
-    a: `Image to Text (Pro) works fully offline — no internet needed. It works best with clear, well-lit photos; very blurry images may not recognize well. The extracted text is copied to your clipboard and saved as a .txt file automatically.` },
+    a: `Image to Text works fully offline — no internet needed. It works best with clear, well-lit photos; very blurry images may not recognize well. The extracted text is copied to your clipboard and saved as a .txt file automatically.` },
   { keys: ['slow','startup','takes long','won\'t open','wont open','freezes'],
     a: `If Nyxon is slow to open, especially right after restarting your PC, it's usually antivirus software re-scanning the app's files from a cold cache — that's normal and should pass. If it happens every single time, or the app never opens at all, use Contact Nyxon and describe what you're seeing.` },
   { keys: ['mac','macos','apple','mac os'],

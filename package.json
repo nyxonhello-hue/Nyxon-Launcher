@@ -69,7 +69,7 @@
     }
   },
   "devDependencies": {
-    "electron": "^38.0.0",
+    "electron": "^38.8.6",
     "electron-builder": "^26.0.0"
   },
   "author": {
