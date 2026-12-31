@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Nyxon Launcher
+Comment=Free cross-platform desktop automation launcher
+Exec=nyxon-launcher
+Icon=io.github.nyxonhello_hue.NyxonLauncher
+Type=Application
+Categories=Utility;FileTools;Office;
+Keywords=automation;files;pdf;organizer;tools;
+StartupNotify=true
+Terminal=false

@@ -1,0 +1,62 @@
+app-id: io.github.nyxonhello_hue.NyxonLauncher
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+base: org.electronjs.Electron2.BaseApp
+base-version: '24.08'
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.node22
+command: nyxon-launcher
+separate-locales: false
+
+finish-args:
+  - --share=ipc
+  - --socket=x11
+  - --socket=wayland
+  - --device=dri
+  - --env=FFMPEG_BIN=/usr/bin/ffmpeg
+  - --filesystem=home
+  - --filesystem=xdg-download
+  - --filesystem=xdg-documents
+  - --socket=pulseaudio
+  - --talk-name=org.freedesktop.Notifications
+
+build-options:
+  append-path: /usr/lib/sdk/node22/bin
+  env:
+    NPM_CONFIG_LOGLEVEL: info
+    npm_config_cache: /run/build/nyxon-launcher/npm-cache
+
+modules:
+  - name: nyxon-launcher
+    buildsystem: simple
+    build-options:
+      env:
+        XDG_CACHE_HOME: /run/build/nyxon-launcher/flatpak-node/cache
+        npm_config_cache: /run/build/nyxon-launcher/flatpak-node/npm-cache
+        npm_config_offline: 'true'
+        npm_config_nodedir: /usr/lib/sdk/node22
+        FFMPEG_BIN: /usr/bin/ffmpeg
+    build-commands:
+      - npm ci --offline --no-audit --no-fund
+      - mkdir -p /app/main
+      - cp -r . /app/main/
+      - |
+        cat > /app/bin/nyxon-launcher << 'EOF'
+        #!/bin/bash
+        export TMPDIR="$XDG_RUNTIME_DIR/app/$FLATPAK_ID"
+        exec zypak-wrapper /app/main/node_modules/electron/dist/electron /app/main "$@"
+        EOF
+      - chmod +x /app/bin/nyxon-launcher
+      - install -Dm644 io.github.nyxonhello_hue.NyxonLauncher.desktop /app/share/applications/${FLATPAK_ID}.desktop
+      - install -Dm644 io.github.nyxonhello_hue.NyxonLauncher.metainfo.xml /app/share/metainfo/${FLATPAK_ID}.metainfo.xml
+      - install -Dm644 assets/icon_256.png /app/share/icons/hicolor/256x256/apps/io.github.nyxonhello_hue.NyxonLauncher.png
+    sources:
+      - type: git
+        url: https://github.com/nyxonhello-hue/Nyxon-Launcher.git
+        tag: v1.2.1
+      - generated-sources.json
+      - type: file
+        path: io.github.nyxonhello_hue.NyxonLauncher.desktop
+      - type: file
+        path: io.github.nyxonhello_hue.NyxonLauncher.metainfo.xml
