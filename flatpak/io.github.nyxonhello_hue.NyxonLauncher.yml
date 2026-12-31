@@ -11,6 +11,7 @@ separate-locales: false
 
 finish-args:
   - --share=ipc
+  - --share=network
   - --socket=x11
   - --socket=wayland
   - --device=dri
@@ -39,6 +40,8 @@ modules:
         FFMPEG_BIN: /usr/bin/ffmpeg
     build-commands:
       - npm ci --offline --no-audit --no-fund
+      - rm -rf node_modules/muhammara/build node_modules/muhammara/src
+      - rm -rf node_modules/electron-winstaller node_modules/electron-builder node_modules/electron-builder-squirrel-windows node_modules/app-builder-lib node_modules/dmg-builder node_modules/postject
       - mkdir -p /app/main
       - cp -r . /app/main/
       - |
@@ -54,7 +57,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/nyxonhello-hue/Nyxon-Launcher.git
-        tag: v1.2.1
+        tag: v1.2.2
       - generated-sources.json
       - type: file
         path: io.github.nyxonhello_hue.NyxonLauncher.desktop
