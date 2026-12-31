@@ -1399,7 +1399,7 @@ ipcMain.handle('gdrive-upload', async (_, srcDir) => {
   }
 
   try {
-const { google } = require('googleapis');
+const google = require('@googleapis/drive');
     const puppeteer = require('puppeteer');
     const oauth2Client = new google.auth.OAuth2(
       process.env.GOOGLE_CLIENT_ID || '',
